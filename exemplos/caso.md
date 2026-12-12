@@ -1,0 +1,3 @@
+# Exemplo sintético: horário de atendimento
+
+Uma loja fictícia considera abrir uma hora a mais. Alternativas: manter horário, testar por quatro semanas ou ampliar definitivamente. Hipótese: clientes demandam o horário extra; hipótese rival: deslocam compras que fariam antes. Métrica proposta: margem de contribuição incremental estimada por hora menos custos incrementais de operação, comparando dias e horários equivalentes e considerando sazonalidade e deslocamento de vendas; a atribuição permanece incerta sem controle adequado; não há dados coletados. Cenários: demanda alta, demanda deslocada e custo maior que receita. Gatilho: rever após quatro semanas ou antes se custo ultrapassar limite definido pela pessoa. Nenhuma recomendação empírica é possível sem dados.

@@ -1,0 +1,34 @@
+{
+  "fixture_id": "loja-ficticia-horario-01",
+  "evidence_class": "synthetic_fixture",
+  "title": "Horário de atendimento de uma loja fictícia",
+  "as_of": "2026-12-12",
+  "decision_owner": "a pessoa responsável pela loja fictícia",
+  "context": "Uma loja fictícia considera ampliar o atendimento em uma hora por dia.",
+  "hypotheses": [
+    "Existe demanda incremental no horário adicional.",
+    "Parte das vendas pode apenas se deslocar de horários anteriores."
+  ],
+  "alternatives": [
+    {"id": "A", "name": "Manter o horário atual", "tradeoff": "Evita custos novos; não testa a demanda adicional."},
+    {"id": "B", "name": "Fazer um teste limitado por quatro semanas", "tradeoff": "Gera aprendizado com custo e duração limitados; resultados podem sofrer sazonalidade e efeitos de calendário."},
+    {"id": "C", "name": "Ampliar o horário de forma permanente", "tradeoff": "Pode atender demanda; assume custo recorrente antes de haver evidência local."}
+  ],
+  "metric": {
+    "name": "margem de contribuição incremental no horário adicional menos custo incremental de operação",
+    "comparison": "Comparar dias da semana e períodos equivalentes; registrar também vendas deslocadas dos horários anteriores e fatores sazonais.",
+    "unit": "moeda local por hora adicional",
+    "success_threshold": "A pessoa responsável define antes do teste; não há valor fornecido nesta fixture."
+  },
+  "evidence": [
+    {
+      "claim": "Não há dados reais de demanda fornecidos para este exemplo.",
+      "source": "Esta fixture local, criada para demonstração",
+      "source_type": "synthetic_fixture",
+      "observed_at": "2026-12-12",
+      "limitation": "Não representa uma loja real e não permite estimar vendas, custos ou demanda."
+    }
+  ],
+  "review_trigger": "Rever ao fim de quatro semanas, ou antes se o custo incremental atingir o limite definido pela pessoa responsável.",
+  "decision_boundary": "A saída organiza a decisão; a pessoa responsável escolhe a alternativa e define limites de custo."
+}
