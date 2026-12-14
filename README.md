@@ -64,3 +64,14 @@ Use apenas fixtures locais confiáveis e sintéticas: `--fixture` lê o caminho 
 
 - [Desenvolvimento de Produto](https://github.com/GabArtista/doze-squad-produto)
 - [Servidor e Ambiente Linux](https://github.com/GabArtista/doze-squad-linux)
+
+## Suporte e contato comercial
+
+Precisa de ajuda com o squad ou quer conversar sobre um projeto com a Doze Tech?
+
+- **Site:** [tech.dozecrew.com](https://tech.dozecrew.com/)
+- **GitHub:** [GabArtista](https://github.com/GabArtista)
+- **WhatsApp:** [(12) 99716-5911](https://wa.me/5512997165911)
+- **E-mail:** [gabrielw.dev@gmail.com](mailto:gabrielw.dev@gmail.com)
+
+Para suporte, inclua o nome do squad e a branch usada. Não envie chaves, senhas ou dados de clientes.
