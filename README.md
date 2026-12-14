@@ -1,6 +1,20 @@
-# Observatório e Tomada de Decisão
+# Doze Tech · Observatório e Tomada de Decisão
 
-Pacote para conversar sobre curiosidades, investigar temas e apoiar decisões quando fizer sentido. A conversa pode começar no Codex usando as instruções de projeto em `AGENTS.md`, ou no Claude Code usando `CLAUDE.md`; os perfis `.claude/agents/` são descrições para Claude Code, não agentes Codex automaticamente disponíveis. O script Python é somente uma demonstração determinística com fixture sintética. Um ensaio de conversa com agentes Codex está registrado em [ensaio multiturno](exemplos/ensaio-codex-multiturno.md), sem confirmar carregamento automático deste AGENTS.md; o runtime Claude Code não foi testado; a importação Mangaba também não foi verificada para estes perfis.
+<p align="center">
+  <img src="docs/doze-capa.svg" alt="Céu azul e nuvens da Doze Tech, com uma mão sustentando uma esfera de vidro." width="100%">
+</p>
+
+## Da conversa à evidência.
+
+Explore uma dúvida, compare fontes e retome o assunto quando quiser. O squad explicita o que é fato, hipótese ou lacuna antes de apoiar uma decisão.
+
+**7 perfis de especialistas** · **Exemplos fictícios** · [Licença MIT](LICENSE)
+
+[Exercício sem modelo](#exercício-separado-sem-modelo) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md)
+
+> **Compatibilidade.** A prévia da Mangaba reconheceu 7 perfis na [revisão pública testada](https://github.com/GabArtista/doze-squad-observatorio/tree/d377151dd7dd853af443185a0756996daff71897). Esta atualização é só visual e não muda os arquivos dos agentes. A prévia não comprova execução ou publicação na vitrine. Este repositório público não inclui os adaptadores multiplataforma.
+
+Pacote para conversar sobre curiosidades, investigar temas e apoiar decisões quando fizer sentido. A conversa pode começar no Codex usando as instruções de projeto em `AGENTS.md`, ou no Claude Code usando `CLAUDE.md`; os perfis `.claude/agents/` são descrições para Claude Code, não agentes Codex automaticamente disponíveis. O script Python é somente uma demonstração determinística com fixture sintética. Um ensaio de conversa com agentes Codex está registrado em [ensaio multiturno](exemplos/ensaio-codex-multiturno.md), sem confirmar carregamento automático deste AGENTS.md; o runtime Claude Code não foi testado.
 
 Comece por [fluxo e governança](docs/fluxo.md), [matriz de papéis](docs/papeis.md) e [exemplo fictício](exemplos/caso.md). Veja [fontes e limites](docs/fontes.md).
 
@@ -13,7 +27,7 @@ Este pacote contém definições e receitas, não um sistema de execução nem g
 1. Revise todos os arquivos, histórico, autoria, direitos e licença; o pacote usa a licença MIT em LICENSE.
 2. Escolha e autorize especificamente o repositório público e o projeto de destino. Somente então disponibilize o commit autorizado para a prévia.
 3. Na prévia normal da Mangaba confira contagem, nomes, descrições, caminhos e commit, inclusive perfis opcionais; registre capturas e erros. Teste execução e permissões separadamente, caso disponíveis. A sintaxe local não comprova importação ou isolamento.
-4. Revise o resultado e obtenha confirmação específica antes de vincular e publicar. Não há remoto nem publicação nesta entrega.
+4. Revise o resultado e obtenha confirmação específica antes de vincular e publicar. O repositório é público no GitHub; este texto não indica uma publicação na Mangaba.
 
 ## Começo rápido: conversa aberta no Codex
 
@@ -36,3 +50,8 @@ Mapa: `AGENTS.md` orienta o Codex e `CLAUDE.md` orienta o Claude Code; `.claude/
 Os perfis Claude declaram uma lista mínima de ferramentas no frontmatter. A sessão e o operador precisam configurar permissões efetivas; listas textuais não substituem controles de segurança. Pesquisa online, testes por shell e outras capacidades exigem configuração e autorização explícitas; não foram testadas no Claude Code nesta revisão.
 
 Use apenas fixtures locais confiáveis e sintéticas: `--fixture` lê o caminho informado e não valida a segurança ou origem de arquivos privados. A saída JSON é dado bruto; quem a renderiza deve tratar o conteúdo como texto.
+
+## Outros squads da Doze Tech
+
+- [Desenvolvimento de Produto](https://github.com/GabArtista/doze-squad-produto)
+- [Servidor e Ambiente Linux](https://github.com/GabArtista/doze-squad-linux)
