@@ -1,0 +1,1 @@
+Caso inteiramente sintético: uma biblioteca fictícia quer entender hipótese sobre horário de funcionamento e demanda. Separe fatos fornecidos, hipóteses e dúvidas; sem dados reais ou efeitos externos.
