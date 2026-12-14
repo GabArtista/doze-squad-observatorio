@@ -62,7 +62,7 @@ Use apenas fixtures locais confiáveis e sintéticas: `--fixture` lê o caminho 
 
 ## Outros squads da Doze Tech
 
-- [Desenvolvimento de Produto](https://github.com/GabArtista/doze-squad-produto)
+- [Desenvolvimento de Produto](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto)
 - [Servidor e Ambiente Linux](https://github.com/GabArtista/doze-squad-linux)
 
 ## Suporte e contato comercial
