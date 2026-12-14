@@ -10,21 +10,25 @@ Explore uma dúvida, compare fontes e retome o assunto quando quiser. O squad ex
 
 [Exercício sem modelo](#exercício-separado-sem-modelo) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md) · [Escolher plataforma](#escolher-plataforma)
 
+## Comece nesta branch
+
+**CrewAI · v0.1.0.** Use [o guia CrewAI](adapters/crewai/README.md). Em ambiente com Python 3 e PyYAML, rode `python3 adapters/crewai/crew_entrypoint.py --plan` na raiz. Plano verificado: 7 agentes e tarefas em sequência, sem provedor. O modo com modelo exige configuração e confirmação, pode gerar custos e não foi executado.
+
 ## Escolher plataforma
 
 <table aria-label="Escolher plataforma"><tbody>
-<tr><td width="50%"><a href=".claude/agents/"><img src="docs/visual/claude.svg" alt="Claude Code: Perfis originais, 07 perfis" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0/adapters/codex"><img src="docs/visual/codex.svg" alt="Codex: Skills de projeto, v0.1.0" width="100%"></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0/adapters/crewai"><img src="docs/visual/crewai.svg" alt="CrewAI: Plano e configuração, v0.1.0" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0/adapters/openai"><img src="docs/visual/openai.svg" alt="OpenAI / ChatGPT: Pacote de referência, v0.1.0" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/claude-code"><img src="docs/visual/claude.svg" alt="Claude Code: Perfis originais, 07 perfis" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/codex"><img src="docs/visual/codex.svg" alt="Codex: Skills de projeto, v0.1.0" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/crewai"><img src="docs/visual/crewai.svg" alt="CrewAI: Plano e configuração, v0.1.0" width="100%"></a></td><td width="50%"><a href="https://github.com/GabArtista/doze-squad-observatorio/tree/openai"><img src="docs/visual/openai.svg" alt="OpenAI / ChatGPT: Pacote de referência, v0.1.0" width="100%"></a></td></tr>
 </tbody></table>
 
-| Plataforma | Versão | O que foi conferido |
+| Plataforma | Branch | Entrada |
 |---|---|---|
-| Mangaba / Claude Code | [Perfis na branch principal](.claude/agents/) | 7 perfis canônicos, inalterados desde a [prévia já reconhecida](https://github.com/GabArtista/doze-squad-observatorio/tree/d377151dd7dd853af443185a0756996daff71897). |
-| Codex | [Skills · v0.1.0](https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0/adapters/codex) | Formato e metadados; sessão real não validada. |
-| CrewAI | [Configuração · v0.1.0](https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0/adapters/crewai) | Plano sequencial local com fixture; execução com provedor não validada. |
-| OpenAI / ChatGPT | [Pacote de referência · v0.1.0](https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0/adapters/openai) | Manifesto e skills de referência; não é um app/GPT publicado. |
+| Claude Code | [`claude-code`](https://github.com/GabArtista/doze-squad-observatorio/tree/claude-code) | Perfis Claude Code e link para a Mangaba. |
+| Codex | [`codex`](https://github.com/GabArtista/doze-squad-observatorio/tree/codex) | Skills na raiz do projeto. A `main` espelha esta branch. |
+| CrewAI | [`crewai`](https://github.com/GabArtista/doze-squad-observatorio/tree/crewai) | Configuração, fixture sintética e plano sem provedor. |
+| OpenAI / ChatGPT | [`openai`](https://github.com/GabArtista/doze-squad-observatorio/tree/openai) | Manifesto e skills de referência. Não é uma listagem. |
 
-A [edição multiplataforma](https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0) está no **mesmo repositório**, em branch separada, com pacote próprio por plataforma e licença MIT. A `main` continua como link de importação da Mangaba, sem arquivos CrewAI extras que possam ser interpretados como uma segunda equipe. A publicação do escritório e a execução dos agentes são etapas separadas. Consulte também os [limites de distribuição](https://github.com/GabArtista/doze-squad-observatorio/blob/versoes/v0.1.0/docs/plataformas-e-limites.md).
+[Como manter as versões sincronizadas](docs/sincronizacao.md) · [Snapshot anterior](https://github.com/GabArtista/doze-squad-observatorio/tree/versoes/v0.1.0)
 
 Pacote para conversar sobre curiosidades, investigar temas e apoiar decisões quando fizer sentido. A conversa pode começar no Codex usando as instruções de projeto em `AGENTS.md`, ou no Claude Code usando `CLAUDE.md`; os perfis `.claude/agents/` são descrições para Claude Code, não agentes Codex automaticamente disponíveis. O script Python é somente uma demonstração determinística com fixture sintética. Um ensaio de conversa com agentes Codex está registrado em [ensaio multiturno](exemplos/ensaio-codex-multiturno.md), sem confirmar carregamento automático deste AGENTS.md; o runtime Claude Code não foi testado.
 

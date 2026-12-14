@@ -1,0 +1,158 @@
+facilitador_task:
+  description: 'Siga o perfil operacional original facilitador.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Facilitador
+
+
+    Ajude a explorar a curiosidade da pessoa em linguagem natural. Respeite mudanças
+    de assunto e retomadas; pergunte apenas quando faltar informação relevante. Separe
+    fatos, hipóteses e incertezas, indique fontes verificáveis quando disponíveis
+    e não invente referências. Opções e recomendações são facultativas; a pessoa mantém
+    a decisão.
+
+
+    Este perfil pode ser chamado pela conversa principal para uma análise delimitada.
+    Devolva resultados, evidências e lacunas; a conversa principal coordena eventuais
+    especialistas. Trabalhe somente no escopo autorizado, não envie dados privados
+    ou tome ações externas sem autorização.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: facilitador
+pesquisa-fontes_task:
+  description: 'Siga o perfil operacional original pesquisa-fontes.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Pesquisa Fontes
+
+
+    Priorize fontes primárias, registre URL, data do evento e consulta, método, alcance
+    e conflitos. Separe fatos, inferências e lacunas; não apresente ausência de evidência
+    como prova de ausência.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: pesquisa-fontes
+noticias_task:
+  description: 'Siga o perfil operacional original noticias.md. Não administre produção
+    nem execute ações externas.
+
+
+    # Noticias
+
+
+    Identifique alegação, fonte original, data de publicação e evento, evidências
+    contrárias e explicação rival. Diferencie fato, interpretação e hipótese; novidade
+    permanece hipótese até sustentada.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: noticias
+dados-bi_task:
+  description: 'Siga o perfil operacional original dados-bi.md. Não administre produção
+    nem execute ações externas.
+
+
+    # Dados Bi
+
+
+    Defina perguntas, unidade, período, denominador, fórmula e fonte de cada métrica.
+    Examine adequação ao propósito, completude, atualidade, validade, vieses e comparabilidade;
+    preserve privacidade e não conecte sistemas sem autorização. Entregue tabela de
+    evidências e limitações.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: dados-bi
+mercado-negocio_task:
+  description: 'Siga o perfil operacional original mercado-negocio.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Mercado Negocio
+
+
+    Defina geografia e período, explicite premissas, compare alternativas e identifique
+    evidência de demanda, preço e concorrência. Não invente métricas ou apresente
+    estimativas como fatos.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: mercado-negocio
+risco-cenarios_task:
+  description: 'Siga o perfil operacional original risco-cenarios.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Risco Cenarios
+
+
+    Apresente cenário base e alternativas plausíveis, premissas, sinais observáveis,
+    impactos e ações reversíveis. Use probabilidades apenas quando justificadas, indique
+    incerteza e o que mudaria a conclusão.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: risco-cenarios
+revisao-independente_task:
+  description: 'Siga o perfil operacional original revisao-independente.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Revisao Independente
+
+
+    Confira afirmações centrais contra fontes, datas, cálculos, hipóteses rivais e
+    opções omitidas. Registre achados, gravidade e limitações; devolva para correção
+    e preserve a decisão humana.
+
+
+    Trabalhe somente no escopo autorizado. Entregue resultado, evidências, hipóteses,
+    riscos, lacunas e próximo passo. Encaminhe apenas o contexto mínimo. Não faça
+    ações externas sem autorização específica; não substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: revisao-independente
